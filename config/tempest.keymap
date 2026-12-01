@@ -576,10 +576,10 @@
         Numbers {
             label = "Numbers";
             bindings = <
-       &kp LG(TAB)  &kp RA(RG(F5))  &kp F12    &kp LS(F12)   &kp DLLR      &kp PRCNT           &kp CARET           &kp AMPS      &kp ASTRK  &kp BACKSPACE
-&none  &kp N1       &kp N2          &kp N3     &kp N4        &kp N5        &kp N6              &kp N7              &kp N8        &kp N9     &kp N0         &none
-       &kp PLUS     &kp MINUS       &kp EQUAL  &kp LBKT      &kp BSLH      &kp PIPE            &kp RBKT            &kp COMMA     &kp DOT    &kp FSLH
-                                    &kp SPACE  &mo_kp 0 ESC  &mo_kp 0 ESC  &mt LEFT_GUI ENTER  &mt LEFT_GUI ENTER  &mo_tog 5 10
+       &kp EXCL  &kp AT     &kp HASH   &kp DOLLAR    &kp PERCENT   &kp CARET           &kp AMPERSAND       &kp ASTERISK  &kp TILDE  &kp BACKSPACE
+&none  &kp N1    &kp N2     &kp N3     &kp N4        &kp N5        &kp N6              &kp N7              &kp N8        &kp N9     &kp N0         &none
+       &kp PLUS  &kp MINUS  &kp EQUAL  &kp LBKT      &kp BSLH      &kp PIPE            &kp RBKT            &kp COMMA     &kp DOT    &kp FSLH
+                            &kp SPACE  &mo_kp 0 ESC  &mo_kp 0 ESC  &mt LEFT_GUI ENTER  &mt LEFT_GUI ENTER  &mo_tog 5 10
             >;
         };
 
@@ -626,10 +626,10 @@
         Macros {
             label = "Macros";
             bindings = <
-       &kp LA(LC(LG(L)))  &kp RG(RA(F5))    &kp F12           &kp LS(F12)        &kp LA(LC(LG(S)))  &kp RG(DOWN)        &none           &kp UP          &none            &kp RG(UP)
-&none  &kp LG(NUMBER_6)   &kp RG(NUMBER_3)  &kp RG(NUMBER_4)  &kp LC(LG(T))      &kp LA(LC(LG(D)))  &none               &kp LEFT        &kp DOWN        &kp RIGHT        &none       &none
-       &kp RG(RA(X))      &kp LG(N1)        &kp LG(N2)        &kp LG(N5)         &kp LA(LC(LG(R)))  &faith_wifi         &mobile_number  &student_email  &personal_email  &stein
-                                            &kp SPACE         &kp LG(BACKSPACE)  &none              &charl_evia_mendez  &mendez_charl   &charl_mendez
+       &kp RG(TAB)       &kp RG(RA(F5))    &kp F12           &kp LA(LC(LG(L)))  &kp LA(LC(LG(S)))  &kp RG(DOWN)        &none           &kp UP          &none            &kp RG(UP)
+&none  &kp LG(NUMBER_6)  &kp RG(NUMBER_3)  &kp RG(NUMBER_4)  &kp LC(LG(T))      &kp LA(LC(LG(D)))  &none               &kp LEFT        &kp DOWN        &kp RIGHT        &none       &none
+       &kp RG(RA(X))     &kp LG(N1)        &kp LG(N2)        &kp LG(N5)         &kp LA(LC(LG(R)))  &faith_wifi         &mobile_number  &student_email  &personal_email  &stein
+                                           &kp SPACE         &kp LG(BACKSPACE)  &none              &charl_evia_mendez  &mendez_charl   &charl_mendez
             >;
         };
 
