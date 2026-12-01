@@ -516,10 +516,10 @@
         Base {
             label = "Base";
             bindings = <
-       &kp Q                   &kp W              &kp F                 &kp P                 &kp B         &kp J                  &kp L                   &kp U                   &kp Y                       &kp BACKSPACE
-&none  &hrm_left LEFT_SHIFT A  &hrm_left LCTRL R  &hrm_left LEFT_ALT S  &hrm_left LEFT_GUI T  &kp G         &kp M                  &hrm_right RIGHT_GUI N  &hrm_right RIGHT_ALT E  &hrm_right RIGHT_CONTROL I  &hrm_right RIGHT_SHIFT O  &none
-       &kp Z                   &kp X              &kp C                 &kp D                 &kp V         &kp K                  &kp H                   &kp COMMA               &kp PERIOD                  &kp SLASH
-                                                  &kp SPACE             &mo_kp 11 TAB         &mo_kp 6 ESC  &mt RIGHT_SHIFT ENTER  &mo_kp (7) RG(TAB)      &mo_tog 5 10
+       &kp Q                   &kp W              &kp F                 &kp P                 &kp B         &kp J                  &kp L                     &kp U                   &kp Y                       &kp BACKSPACE
+&none  &hrm_left LEFT_SHIFT A  &hrm_left LCTRL R  &hrm_left LEFT_ALT S  &hrm_left LEFT_GUI T  &kp G         &kp M                  &hrm_right RIGHT_GUI N    &hrm_right RIGHT_ALT E  &hrm_right RIGHT_CONTROL I  &hrm_right RIGHT_SHIFT O  &none
+       &kp Z                   &kp X              &kp C                 &kp D                 &kp V         &kp K                  &kp H                     &kp COMMA               &kp PERIOD                  &kp SLASH
+                                                  &kp SPACE             &mo_kp 11 TAB         &mo_kp 6 ESC  &mt RIGHT_SHIFT ENTER  &mo_kp (7) LA(BACKSPACE)  &mo_tog 5 10
             >;
         };
 
