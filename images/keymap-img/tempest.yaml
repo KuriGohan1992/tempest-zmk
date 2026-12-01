@@ -34,7 +34,7 @@ layers:
   - .
   - {t: /, s: '?'}
   - ⎵
-  - {t: ESC, h: Macros}
+  - {t: ↹, h: Macros}
   - {t: ESC, h: Numbers}
   - {t: ENTER, h: ⇧}
   - {t: ENTER, h: Mouse}
@@ -727,9 +727,6 @@ combos:
   l: [Base, QWERTY, CodeChm]
 - p: [26, 25]
   k: '&select_line'
-  l: [Base, QWERTY, CodeChm]
-- p: [0, 1]
-  k: ↹
   l: [Base, QWERTY, CodeChm]
 - p: [7, 8]
   k: '&low_you'
