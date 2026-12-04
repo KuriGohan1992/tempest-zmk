@@ -508,6 +508,15 @@
             wait-ms = <20>;
             tap-ms = <20>;
         };
+
+        faith_full: faith_full {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LS(F) &kp I &kp R &kp S &kp T &kp SPACE &kp LS(A) &kp S &kp I &kp A &kp SPACE &kp LS(I) &kp N &kp S &kp T &kp I &kp T &kp U &kp T &kp E &kp SPACE &kp O &kp F &kp SPACE &kp LS(T) &kp E &kp C &kp H &kp N &kp O &kp L &kp O &kp G &kp Y &kp SPACE &kp A &kp N &kp D &kp SPACE &kp LS(H) &kp U &kp M &kp A &kp N &kp I &kp T &kp I &kp E &kp S>;
+            label = "FAITH_FULL";
+            wait-ms = <10>;
+            tap-ms = <10>;
+        };
     };
 
     keymap {
@@ -627,7 +636,7 @@
             label = "Macros";
             bindings = <
        &kp RG(TAB)       &kp RG(RA(F5))    &kp F12           &kp LA(LC(LG(L)))  &kp LA(LC(LG(S)))  &none               &none           &kp UP          &none            &none
-&none  &kp LG(NUMBER_6)  &kp RG(NUMBER_3)  &kp RG(NUMBER_4)  &kp LC(LG(T))      &kp LA(LC(LG(D)))  &none               &kp LEFT        &kp DOWN        &kp RIGHT        &none   &none
+&none  &kp LG(NUMBER_6)  &kp RG(NUMBER_3)  &kp RG(NUMBER_4)  &kp LC(LG(T))      &kp LA(LC(LG(D)))  &faith_full         &kp LEFT        &kp DOWN        &kp RIGHT        &none   &none
        &kp RG(RA(X))     &kp LG(N1)        &kp LG(N2)        &kp LG(N5)         &kp LA(LC(LG(R)))  &faith_wifi         &mobile_number  &student_email  &personal_email  &stein
                                            &kp SPACE         &kp LG(BACKSPACE)  &none              &charl_evia_mendez  &mendez_charl   &charl_mendez
             >;
