@@ -517,6 +517,13 @@
             wait-ms = <10>;
             tap-ms = <10>;
         };
+
+        elphelt_ult_right: elphelt_ult_right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp A &kp S &kp D &kp A &kp K>;
+            label = "ELPHELT_ULT_RIGHT";
+        };
     };
 
     keymap {
@@ -645,9 +652,9 @@
         GGST_arrow {
             label = "GGSTarrw";
             bindings = <
-       &kp RG(Q)  &none  &kp BSPC  &kp LEFT   &kp TILDE  &kp BSLH  &kp INS    &none          &none     &kp O
-&none  &none      &none  &kp X     &kp DOWN   &kp UP     &kp RBKT  &kp DEL    &kp END        &kp HOME  &kp PAGE_UP  &none
-       &kp LBKT   &none  &kp C     &kp RIGHT  &kp U      &none     &kp K      &kp I          &kp L     &none
+       &kp RG(Q)  &none  &kp BSPC  &kp LEFT   &kp TILDE  &kp BSLH  &kp INS    &elphelt_ult_left  &elphelt_ult_right  &kp O
+&none  &none      &none  &kp X     &kp DOWN   &kp UP     &kp RBKT  &kp DEL    &kp END            &kp HOME            &kp PAGE_UP  &none
+       &kp LBKT   &none  &kp C     &kp RIGHT  &kp U      &none     &kp K      &kp I              &kp L               &none
                          &to 13    &kp N0     &none      &none     &kp ENTER  &kp PAGE_DOWN
             >;
         };
